@@ -1,7 +1,6 @@
 # Hello, I'm Zakia Al Kadri
 
 ## 🎯 Machine Learning Researcher | Instructor
-* **📍 Location:** San Angelo, Texas | 
 * **🎓 Education:** M.S. in Computer Science | IBM Data Science Professional Certification
 ---
 ## ⚙️ Featured Projects
