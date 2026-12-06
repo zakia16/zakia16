@@ -1,6 +1,6 @@
 # Hello, I'm Zakia Al Kadri
 
-## 🎯 Machine Learning Researcher | Instructor
+##  Machine Learning Researcher | Instructor
 * **🎓 Education:** M.S. in Computer Science | IBM Data Science Professional Certification
 ---
 ## ⚙️ Featured Projects
